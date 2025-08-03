@@ -1,0 +1,6 @@
+D:\programming\Projects\BankDataAccessLayer\bin\Debug\BankDataAccessLayer.dll
+D:\programming\Projects\BankDataAccessLayer\bin\Debug\BankDataAccessLayer.pdb
+D:\programming\Projects\BankDataAccessLayer\obj\Debug\BankDataAccessLayer.csproj.AssemblyReference.cache
+D:\programming\Projects\BankDataAccessLayer\obj\Debug\BankDataAccessLayer.csproj.CoreCompileInputs.cache
+D:\programming\Projects\BankDataAccessLayer\obj\Debug\BankDataAccessLayer.dll
+D:\programming\Projects\BankDataAccessLayer\obj\Debug\BankDataAccessLayer.pdb

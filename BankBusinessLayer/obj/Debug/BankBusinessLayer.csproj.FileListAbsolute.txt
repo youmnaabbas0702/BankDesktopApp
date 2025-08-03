@@ -1,0 +1,9 @@
+D:\programming\Projects\BankBusinessLayer\bin\Debug\BankBusinessLayer.dll
+D:\programming\Projects\BankBusinessLayer\bin\Debug\BankBusinessLayer.pdb
+D:\programming\Projects\BankBusinessLayer\bin\Debug\BankDataAccessLayer.dll
+D:\programming\Projects\BankBusinessLayer\bin\Debug\BankDataAccessLayer.pdb
+D:\programming\Projects\BankBusinessLayer\obj\Debug\BankBusinessLayer.csproj.AssemblyReference.cache
+D:\programming\Projects\BankBusinessLayer\obj\Debug\BankBusinessLayer.csproj.CoreCompileInputs.cache
+D:\programming\Projects\BankBusinessLayer\obj\Debug\BankBusi.6BD26524.Up2Date
+D:\programming\Projects\BankBusinessLayer\obj\Debug\BankBusinessLayer.dll
+D:\programming\Projects\BankBusinessLayer\obj\Debug\BankBusinessLayer.pdb
